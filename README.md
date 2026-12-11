@@ -1,2 +1,3 @@
-# demo-pasteleria-el-carrusel
-Demo de tienda en línea para Pastelería El Carrusel
+# Pastelería El Carrusel (demo)
+
+Tienda de demostración con productos de ejemplo. No usa Google Sheets: los cambios hechos en `admin/` se guardan en el navegador de quien la prueba.
